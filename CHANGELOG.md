@@ -8,4 +8,4 @@
 - Added Devil's Deal Deck
 
 ## 1.0.0
-- First Release with 10 decks straight from Trifolium
+- First Release with 8 decks straight from Trifolium
