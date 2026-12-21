@@ -2,12 +2,11 @@ SMODS.Back {
     key = "devil",
     atlas = 'deck_atlas',
     pos = { x = 1, y = 1 },
-    config = { extra = { credit = 20, target_antes = 2, current_antes = 0 } },
+    config = { extra = { credit = 20, target_antes = 2 } },
     
     loc_vars = function(self, info_queue, back)
         return { vars = { self.config.extra.credit,
                           self.config.extra.target_antes,
-                          self.config.extra.current_antes
                } }
     end,
     
@@ -36,8 +35,9 @@ SMODS.Back {
     
     calculate = function(self, back, context)
 	if context.ante_change then
-	    self.config.extra.current_antes = (self.config.extra.current_antes or 0) + 1
-            if (self.config.extra.current_antes % self.config.extra.target_antes) == 0 then
+	    G.GAME.bke_devil_antes = (G.GAME.bke_devil_antes or 0) + 1
+            if G.GAME.bke_devil_antes >= self.config.extra.target_antes then
+                G.GAME.bke_devil_antes = 0
                 G.E_MANAGER:add_event(Event({
                     trigger = 'after',
                     delay = 0.4,
@@ -46,13 +46,12 @@ SMODS.Back {
                             set = 'Spectral',
                             key = 'c_wraith',
                             edition = 'e_negative',
-                            area = G.consumables,
+                            area = G.consumeables,
                             key_append = 'fbl_devil',
                     })
                     return true
                 end
                 }))
-                self.config.extra.current_antes = 0
             end
         end  
     end,                  
