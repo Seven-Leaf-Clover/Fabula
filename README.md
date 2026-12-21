@@ -1,3 +1,5 @@
+## Fabula
+
 Incredibly enough, even though decks are one of the most recurrent things players would engage with as opposed to Jokers or pretty much any other in-run system, they are not very common in mods. I don't know why, honestly.
 
 Whenever I do find them, they tend to either be akin to the 3 initial decks which I understand to be effectively tutorial decks or way too constraining/linear to the point they would be better as a challenge.
@@ -8,12 +10,30 @@ The objective of this mod is to provide the scene with high quality decks.
 
 Every deck can be reviewed on the Mod's wiki!: https://balatromods.miraheze.org/wiki/Fabula 
 
-You can also find an offline description of every deck in the **Summary** folder.
+You can also find an offline description of every deck in the **Summary** .txt file.
 
 Also, you have my blessing to use the assets for your own work.
 
+## Other mods I have worked on!
+
+Balatro: King's Edition - A systematic Improvement of Balatro:
+
+GitHub: https://github.com/Seven-Leaf-Clover/BalatroKE
+
+Thunderstore: https://thunderstore.io/c/balatro/p/SevenLeafClover/BalatroKE/
+
+O's Melodies - A fork of Opandora's Box with 3 new themes for Balatro made by Opan!:
+
+GitHub: https://github.com/Seven-Leaf-Clover/OsMelodies
+
 ## Communication
 
-Please send any thoughts regarding the mod to Fabula's Discord thread or to my DMs, thanks. <3
+Suggestions and Bug reports are welcome on GitHub and on Discord.
 
-https://discord.com/channels/1116389027176787968/1502479516210303078
+Any questions or ideas you want to share about the project are welcome in my mail and also on Discord.
+
+Mail: Seven-Leaf-Clovers@protonmail.com
+
+Discord Username: clovers00
+
+Discord Thread: https://discord.com/channels/1116389027176787968/1502479516210303078
