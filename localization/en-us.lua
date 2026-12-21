@@ -94,10 +94,31 @@ return {
                  },
              },
          },
+         Mod = {
+            Fabula = {
+                name = "Fabula", 
+                text = {
+                    "{C:c7b06f,s:1.8}Fabula",
+                    "",
+                    "{s:1.1}Slightly complex and flavorful decks",
+                    "{s:1.1}Made with a lot of luck and love {}{C:dark_edition,E:1,s:1.1}<3{}",
+                },
+            },
+        },    
     },
     misc = {
         dictionary = {
             fbl_highway = "5 Hands",
+           -- Credits Tab
+            fbl_credits_title = "Fabula",
+	    fbl_credits_clover = "Design and Code: {C:green,E:1}Clover{}!",
+	    fbl_credits_art = {
+	     		   "Art: {C:green,E:1}Clover{} with a lot of image",
+	     		   "{C:edition,E:2}sampling{} from the internet!",
+	    },
+	    fbl_credits_thanks = { 
+	     		       "Thanks for playing! {C:dark_edition,E:1}<3{}",
+	    },		  	 	            
         },
     },    
 }    
