@@ -18,13 +18,13 @@ Also, you have my blessing to use the assets for your own work.
 
 Balatro: King's Edition - A systematic Improvement of Balatro:
 
-GitHub: https://github.com/Seven-Leaf-Clover/BalatroKE
+* GitHub: https://github.com/Seven-Leaf-Clover/BalatroKE
 
-Thunderstore: https://thunderstore.io/c/balatro/p/SevenLeafClover/BalatroKE/
+* Thunderstore: https://thunderstore.io/c/balatro/p/SevenLeafClover/BalatroKE/
 
 O's Melodies - A fork of Opandora's Box with 3 new themes for Balatro made by Opan!:
 
-GitHub: https://github.com/Seven-Leaf-Clover/OsMelodies
+* GitHub: https://github.com/Seven-Leaf-Clover/OsMelodies
 
 ## Communication
 
@@ -36,4 +36,14 @@ Mail: Seven-Leaf-Clovers@protonmail.com
 
 Discord Username: clovers00
 
-Discord Thread: https://discord.com/channels/1116389027176787968/1502479516210303078
+You may also use the Fabula Discord thread if you wish.
+
+## Support
+
+If you have found anything of value in this project and wish to support, I would really appreciate it. 
+
+I will use the resources to improve my ancient set-up and free up time to keep on supporting Fabula and making stuff.
+
+Buymeacoffee: https://buymeacoffee.com/seven.leaf.clover
+
+Liberapay: https://liberapay.com/Seven-Leaf-Clover/
