@@ -1,7 +1,7 @@
 {
 	"name": "Fabula",
 	"description": "Slightly Complex and Flavorful Decks",
-	"version_number": "1.1.5",
+	"version_number": "1.1.1",
 	"website_url": "https://github.com/Seven-Leaf-Clover/Fabula",
 	"dependencies": ["Thunderstore-lovely-0.10.0",
 	                 "Steamodded-Steamodded-26.1002.0"
