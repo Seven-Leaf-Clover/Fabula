@@ -93,6 +93,24 @@ return {
                      'Win on ante {C:attention}#1#{}',
                  },
              },
+             b_fbl_caravan = {
+                 name = "Caravan Deck",
+                 text = {
+                     "Start with extra {C:money}$#1#{}",
+                     "The {C:attention}Shop{} only opens at",
+                     "the start of each {C:attention}Ante{}",
+                     "with {C:attention}+#2#{} of each item",
+                 },
+             },
+             b_fbl_jeopardy = {
+                name = "Jeopardy Deck",
+                text = {
+                    "{C:attention}Boss Blinds{} can be",
+                    "rerolled up to {C:attention}#1#{} times.",
+                    "Each reroll adds {C:red}+#2#%{}",
+                    "Blind size and {C:money}$#3#{} reward",
+                },
+            },
          },
          Mod = {
             Fabula = {
@@ -119,6 +137,6 @@ return {
 	    fbl_credits_thanks = { 
 	     		       "Thanks for playing! {C:dark_edition,E:1}<3{}",
 	    },		  	 	            
-        },
+        },   
     },    
 }    
