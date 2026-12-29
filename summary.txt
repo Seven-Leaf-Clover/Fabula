@@ -49,7 +49,7 @@
 
            -- Roller Deck --
 
-     Start run with Reroll Surplus
+     Start run with Reroll Surplus.
         -1 Booster Pack in shop
 
 ---------------------------------------
@@ -88,3 +88,21 @@
          Get a Negative Wraith
          every 2 ante changes.
         Money is harder to find
+
+---------------------------------------
+
+           -- Caravan Deck --
+
+          Start with extra $5.
+         The Shop only opens at
+         the start of each ante
+          with +2 of each item
+
+---------------------------------------
+
+          -- Jeopardy Deck --
+
+           Boss Blinds can be
+        rerolled up to 3 times.
+         Each reroll adds +25%
+        Blind Size and $2 reward
