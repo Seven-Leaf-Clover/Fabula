@@ -1,3 +1,7 @@
+## 1.2.0
+- Added Caravan Deck
+- Added Jeopardy Deck
+
 ## 1.1.1
 - Fixed bugs in all decks except Séance and Roller
 - Added a mod description and credits tab
