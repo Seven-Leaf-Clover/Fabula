@@ -13,7 +13,7 @@ SMODS.Back {
         G.E_MANAGER:add_event(Event({
             func = function()
                 if G.playing_cards then
-                    add_tag(Tag('tag_coupon'))
+                    add_tag({ key = 'tag_coupon' })
                     play_sound('generic1', 0.9 + math.random()*0.1, 0.8)
                     return true
                 end

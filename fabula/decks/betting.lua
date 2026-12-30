@@ -15,7 +15,7 @@ SMODS.Back {
                         SMODS.add_card({
                             set = 'Tarot',
                             key = 'c_wheel_of_fortune',
-                            area = G.consumables,
+                            area = G.consumeables,
                             key_append = 'tfl_gambling',
                     })
                     G.GAME.consumeable_buffer = 0
