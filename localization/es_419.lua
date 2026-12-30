@@ -76,11 +76,45 @@ return {
                     'las Cartas del {C:tarot}Tarots{} ya no aparecen',
                 },
             },
+            b_fbl_devil = {
+                name = "Baraja del Pacto",
+                text = {
+                    'Puedes tener hasta {C:red}-#1#{} en deuda',
+                    'Obtienes un {C:spectral,T:c_wraith}Espectro{} {C:dark_edition}Negativo{}',
+                    'cada {C:attention}#2#{} Apuestas',
+                    'El dinero es {C:red}más difícil{} de encontrar',
+                },
+            },
+            b_fbl_accelerator = {
+                name = "Baraja Aceleradora",
+                text = {
+                    'Si {C:attention}omites{} una {C:attention}Ciega{}',
+                    'dos veces seguidas, otorga una',
+                    '{C:dark_edition}Negativa{} a un {C:attention}Comodín{} al azar',
+                    'Debes ganar en la Apuesta {C:attention}#1#{}',
+                },
+            },
+            b_fbl_caravan = {
+                name = "Baraja de Caravana",
+                text = {
+                    'Comienzas con {C:money}$#1#{} extra',
+                    'La {C:attention}Tienda{} solo abre al',
+                    'inicio de cada {C:attention}Apuesta{}',
+                    'con {C:attention}+#2#{} de cada artículo',
+                },
+            },
+            b_fbl_jeopardy = {
+                name = "Baraja Jeopardy",
+                text = {
+                    'Las {C:attention}Ciegas Jefe{} se pueden',
+                    'renovar hasta {C:attention}#1#{} veces.',
+                    'Cada renovación añade {C:red}+#2#%{} al tamaño',
+                    'de la Ciega y {C:money}$#3#{} a la recompensa',
+                },
+            },
         },
    },
    misc = {
-       dictionary = {
-           fbl_highway = "5 Manos",
-       },
+       dictionary = { fbl_highway = "5 Manos", },
    },
 }

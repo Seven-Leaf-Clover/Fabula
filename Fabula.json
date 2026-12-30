@@ -9,8 +9,7 @@
 	"priority": 1,
 	"badge_colour": "c7b06f",
 	"badge_text_colour": "FFFFFF",
-	"version": "1.0",
-	"dependencies": [
-
-	        ],
+	"icon_path": "mod_logo.png",
+	"version": "1.2",
+	"dependencies": [ ]
 }
