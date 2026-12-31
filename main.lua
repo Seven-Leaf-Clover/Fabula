@@ -1,8 +1,5 @@
 -- Assets
-SMODS.Atlas { key = "modicon", path = "modicon.png", px = 32, py = 32 }
 SMODS.Atlas { key = "deck_atlas", path = "decks.png", px = 71, py = 95 }
-
-
 
 -- Global Table
 Fabula = {}
@@ -21,10 +18,8 @@ function Fabula.load_folder(subdir)
     end
 end
 
-
 -- Libs
 assert(SMODS.load_file('libs/mod_tab.lua'))()
-
 
 -- Decks
 Fabula.load_folder("fabula/decks")
