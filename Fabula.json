@@ -9,8 +9,10 @@
 	"priority": 1,
 	"badge_colour": "c7b06f",
 	"badge_text_colour": "FFFFFF",
-	"version": "1.0",
+	"icon_path": "modicon.png",
+	"icon_width": 32,
+	"version": "1.2.0",
 	"dependencies": [
-
-	        ],
+		"Steamodded (>=26.1002.0)"
+	]
 }
